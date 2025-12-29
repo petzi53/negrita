@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<rsd version="1.0" xmlns="http://archipelago.phrasewise.com/rsd">
+	<service>
+		<engineName>UserLand Frontier v9.0.1b6</engineName>
+		<engineLink>http://frontier.userland.com/</engineLink>
+		<homePageLink>../default.htm</homePageLink>
+		<apis>
+			<api name="MetaWeblog" preferred="true" apiLink="http://www.c3-initiative.info/RPC2" blogID="../default.htm"/>
+			<api name="Manila" preferred="false" apiLink="http://www.c3-initiative.info/RPC2" blogID="negrita"/>
+			</apis>
+		</service>
+	</rsd>
